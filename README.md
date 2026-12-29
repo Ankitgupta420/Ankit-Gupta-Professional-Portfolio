@@ -2,7 +2,7 @@
 
 Business Analyst | ERP Implementation | Functional Consulting | Business Process Analysis
 
-[View my live portfolio](https://ankitgupta420.github.io/ankit-gupta-portfolio/) · [LinkedIn](https://www.linkedin.com/in/ankitgupta420/)
+[View my live portfolio](https://ankitgupta420.github.io/Ankit-Gupta-Professional-Portfolio/) · [LinkedIn](https://www.linkedin.com/in/ankitgupta420/)
 
 ## About
 
@@ -18,4 +18,4 @@ Business Analyst at Webkul Software with 2.5 years of overall IT experience, inc
 
 ## Website
 
-This repository hosts my professional portfolio using GitHub Pages. The published portfolio is in the `ankit-gupta-portfolio/` directory.
+This repository hosts my professional portfolio using GitHub Pages. The published portfolio is served from the repository root. The existing `ankit-gupta-portfolio/` directory remains available as a legacy path.
